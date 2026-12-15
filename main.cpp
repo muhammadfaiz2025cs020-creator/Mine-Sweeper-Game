@@ -3,6 +3,7 @@
 #include <cstdlib>
 #include <ctime>
 #include <cctype>
+
 using namespace std;
 
 const int SIZE = 9;
